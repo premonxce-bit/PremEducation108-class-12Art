@@ -1,6 +1,22 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
+  <!-- Google Tag Manager (Class 12 Arts Portal) -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-5367L4DM');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Google tag (gtag.js) — GA4 Analytics (Class 12 Arts Portal) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0BR2MNC0YC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0BR2MNC0YC');
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Prem Kumar — JAC Board Class 12 Arts 2027 Free Online Practice Portal</title>
@@ -8,7 +24,7 @@
   <meta property="og:title" content="Prem Kumar — JAC Board Class 12 Arts 2027 Free Online Practice Portal">
   <meta property="og:description" content="100% Free Online Practice — Experience your real JAC Class 12 Arts Board Exam 2027! 80M / Geo 70M Full Mock, 44M Chapter Test, 98 Chapters Checklist, Self Copy Check & Printable Marksheet.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#1e1b4b">
+  <meta name="theme-color" content="#4c0519">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e1b4b'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%23fbbf24' stroke-width='3'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-weight='900' font-size='28' fill='%23fcd34d'%3EPK%3C/text%3E%3C/svg%3E">
 
   <!-- Tailwind CSS CDN & Classic Academic Google Fonts -->
@@ -21,7 +37,7 @@
     html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
     body {
       font-family: 'Noto Sans Devanagari', 'Inter', system-ui, -apple-system, sans-serif;
-      background-color: #f4f6fb;
+      background-color: #fdf8f6;
       color: #0f172a;
     }
     .font-classic {
@@ -29,7 +45,7 @@
     }
     /* Ruled Notebook Answer Sheet */
     .ruled-notebook {
-      background-color: #fffef9;
+      background-color: #fffdfb;
       background-image: linear-gradient(to bottom, transparent 31px, #d6d3d1 31px);
       background-size: 100% 32px;
       line-height: 32px;
@@ -58,6 +74,10 @@
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5367L4DM"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
 
 <!-- ==================== TOAST NOTIFICATION ==================== -->
 <div id="toast-box" class="hidden fixed top-5 right-5 z-[120] max-w-sm bg-slate-900 text-amber-50 px-4 py-3 rounded-xl shadow-2xl border-l-4 border-amber-400 text-sm font-semibold"></div>
@@ -67,10 +87,10 @@
   <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200">
     <h3 class="font-classic text-lg font-extrabold text-slate-900 mb-1">🎓 Enter Student Name</h3>
     <p class="text-xs text-slate-500 mb-4">This name will appear in the Exam Hall and on your printable JAC Practice Marksheet.</p>
-    <input id="student-name-input" type="text" maxlength="40" onkeydown="handleNameKeydown(event)" placeholder="e.g., Rahul Kumar / Priya Kumari" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-indigo-600 focus:outline-none text-sm font-semibold mb-4">
+    <input id="student-name-input" type="text" maxlength="40" onkeydown="handleNameKeydown(event)" placeholder="e.g., Rahul Kumar / Priya Kumari" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-rose-700 focus:outline-none text-sm font-semibold mb-4">
     <div class="flex justify-end gap-2">
       <button type="button" onclick="closeNameModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-sm font-bold hover:bg-slate-50">Cancel</button>
-      <button type="button" onclick="saveStudentName()" class="px-4 py-2 rounded-xl bg-indigo-700 text-white text-sm font-bold hover:bg-indigo-800 shadow-sm">Save Name ✔</button>
+      <button type="button" onclick="saveStudentName()" class="px-4 py-2 rounded-xl bg-rose-800 text-white text-sm font-bold hover:bg-rose-800 shadow-sm">Save Name ✔</button>
     </div>
   </div>
 </div>
@@ -82,7 +102,7 @@
     <div id="submit-modal-details" class="text-sm text-slate-600 space-y-1.5 mb-5 bg-slate-50 p-3.5 rounded-xl border border-slate-200"></div>
     <div class="flex justify-end gap-2.5">
       <button type="button" onclick="closeSubmitModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-sm font-bold hover:bg-slate-50">Review Paper</button>
-      <button type="button" onclick="finalizeExamSubmission()" class="px-5 py-2.5 rounded-xl bg-indigo-700 text-white text-sm font-bold hover:bg-indigo-800 shadow-md">Yes, Submit ✔</button>
+      <button type="button" onclick="finalizeExamSubmission()" class="px-5 py-2.5 rounded-xl bg-rose-800 text-white text-sm font-bold hover:bg-rose-800 shadow-md">Yes, Submit ✔</button>
     </div>
   </div>
 </div>
@@ -95,7 +115,7 @@
       If you exit now, your unsaved answers for this ongoing test will be cleared. Do you want to go back to the Home Portal?
     </p>
     <div class="flex justify-end gap-2.5">
-      <button type="button" onclick="closeExitExamModal()" class="px-4 py-2.5 rounded-xl bg-indigo-700 text-white text-sm font-bold hover:bg-indigo-800 shadow-sm">Continue Test</button>
+      <button type="button" onclick="closeExitExamModal()" class="px-4 py-2.5 rounded-xl bg-rose-800 text-white text-sm font-bold hover:bg-rose-800 shadow-sm">Continue Test</button>
       <button type="button" onclick="confirmExitExam()" class="px-4 py-2.5 rounded-xl bg-red-50 border border-red-300 text-red-700 text-sm font-bold hover:bg-red-100">Yes, Exit</button>
     </div>
   </div>
@@ -116,7 +136,7 @@
       <!-- Share Full Website Link -->
       <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-300 flex items-center justify-between gap-3">
         <div class="flex items-center gap-2.5 min-w-0">
-          <div class="w-9 h-9 rounded-xl bg-indigo-950 text-amber-300 font-classic font-black text-sm flex items-center justify-center shrink-0">PK</div>
+          <div class="w-9 h-9 rounded-xl bg-rose-950 text-amber-300 font-classic font-black text-sm flex items-center justify-center shrink-0">PK</div>
           <div class="min-w-0">
             <div class="text-sm font-extrabold text-slate-900 truncate">Full Website Link</div>
             <div id="share-website-url-preview" class="text-[11px] font-semibold text-slate-500 truncate">Live Practice Portal URL</div>
@@ -146,7 +166,7 @@
       </div>
 
       <!-- Share WhatsApp Channel -->
-      <div class="p-3.5 rounded-xl bg-indigo-50/70 border border-indigo-200 flex items-center justify-between gap-3">
+      <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200 flex items-center justify-between gap-3">
         <div class="flex items-center gap-2.5 min-w-0">
           <div class="w-9 h-9 rounded-xl bg-slate-900 border border-amber-400/60 flex items-center justify-center shrink-0">
             <svg class="w-5 h-5 fill-[#25D366]" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2C6.494 2 2 6.494 2 12.031c0 1.766.462 3.49 1.339 5.01L2 22l5.106-1.338a9.986 9.986 0 0 0 4.925 1.298h.004c5.536 0 10.03-4.494 10.03-10.031C22.065 6.494 17.567 2 12.031 2zm5.847 14.17c-.246.693-1.44 1.326-1.995 1.409-.513.077-1.16.109-1.872-.118-.434-.139-.99-.322-1.703-.63-2.997-1.294-4.953-4.316-5.103-4.516-.15-.2-1.22-1.622-1.22-3.095 0-1.473.77-2.196 1.044-2.495.274-.299.598-.374.797-.374.199 0 .398.002.573.01.184.009.43-.07.673.514.249.6.847 2.071.922 2.221.075.15.125.324.025.524-.1.2-.15.324-.299.499-.15.174-.315.39-.449.524-.149.149-.304.312-.131.611.174.299.774 1.277 1.662 2.069 1.142 1.018 2.104 1.334 2.403 1.483.299.15.473.125.648-.075.174-.2.747-.873.947-1.172.199-.299.399-.249.673-.15.274.1 1.744.823 2.043.972.299.15.498.225.573.349.075.125.075.723-.172 1.416z"/></svg>
@@ -163,7 +183,7 @@
       </div>
 
       <!-- Share Both Channels Together -->
-      <button type="button" onclick="shareChannel('both')" class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 hover:from-black hover:to-black text-amber-300 border border-amber-400/60 text-xs sm:text-sm font-extrabold shadow-md flex items-center justify-center gap-2 transition active:scale-[0.99]">
+      <button type="button" onclick="shareChannel('both')" class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-stone-950 via-rose-950 to-stone-950 hover:from-black hover:to-black text-amber-300 border border-amber-400/60 text-xs sm:text-sm font-extrabold shadow-md flex items-center justify-center gap-2 transition active:scale-[0.99]">
         <svg class="w-4 h-4 fill-none stroke-current shrink-0" viewBox="0 0 24 24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg><span>Share Both Channels (YouTube + WhatsApp)</span>
       </button>
     </div>
@@ -173,7 +193,7 @@
 <!-- ==================== MAIN PORTAL SHELL ==================== -->
 <div id="app-shell" class="flex-1 flex flex-col">
   <!-- Royal Navy & Classic Gold Top Navbar -->
-  <header class="sticky top-0 z-50 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border-b-4 border-amber-400 shadow-xl">
+  <header class="sticky top-0 z-50 bg-gradient-to-r from-stone-950 via-rose-950 to-stone-950 text-white border-b-4 border-amber-400 shadow-xl">
     <div class="max-w-7xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3">
         <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-400 via-amber-500 to-orange-500 text-slate-950 font-classic font-black text-lg flex items-center justify-center shadow-md shrink-0 ring-2 ring-amber-200/50">PK</div>
@@ -182,7 +202,7 @@
             <h1 class="font-classic text-base sm:text-lg font-extrabold tracking-tight text-white">JAC Board Class 12 Arts 2027 — Online Practice Portal</h1>
             <a href="#creator-tribute" onclick="scrollToCreator(event)" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-400/15 border border-amber-300/60 text-amber-200 text-xs font-extrabold hover:bg-amber-400/25 transition">👑 Created by Prem Kumar</a>
           </div>
-          <p class="text-xs text-indigo-200/90 mt-0.5">100% Free Online Practice • Hindi Medium • 98 Chapters • 80M / Geo 70M Mock &amp; 44M Chapter Test</p>
+          <p class="text-xs text-rose-100/90 mt-0.5">100% Free Online Practice • Hindi Medium • 98 Chapters • 80M / Geo 70M Mock &amp; 44M Chapter Test</p>
         </div>
       </div>
 
@@ -199,12 +219,12 @@
           <svg class="w-4 h-4 fill-none stroke-current shrink-0" viewBox="0 0 24 24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
           <span>Share Website</span>
         </button>
-        <button type="button" onclick="openNameModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 border border-indigo-300/35 text-white text-xs font-bold transition">
+        <button type="button" onclick="openNameModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 border border-rose-300/35 text-white text-xs font-bold transition">
           <span>🎓</span>
           <span id="nav-student-name">Student (Edit Name)</span>
           <span class="text-amber-300">✎</span>
         </button>
-        <div class="px-3 py-1.5 rounded-xl bg-indigo-500/25 border border-indigo-300/40 text-xs font-bold text-amber-200">
+        <div class="px-3 py-1.5 rounded-xl bg-rose-500/25 border border-rose-300/40 text-xs font-bold text-amber-200">
           📘 <span id="nav-chap-count">0/98</span>
         </div>
       </div>
@@ -216,10 +236,10 @@
         <button type="button" data-tab="launcher" onclick="switchTab('launcher')" class="nav-tab-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 shadow-md">
           <span>🏠</span><span>Test Launcher</span>
         </button>
-        <button type="button" data-tab="syllabus" onclick="switchTab('syllabus')" class="nav-tab-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-indigo-100/85 hover:bg-white/10 hover:text-white">
+        <button type="button" data-tab="syllabus" onclick="switchTab('syllabus')" class="nav-tab-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-rose-100/85 hover:bg-white/10 hover:text-white">
           <span>📚</span><span>Checklist (98)</span>
         </button>
-        <button type="button" data-tab="history" onclick="switchTab('history')" class="nav-tab-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-indigo-100/85 hover:bg-white/10 hover:text-white">
+        <button type="button" data-tab="history" onclick="switchTab('history')" class="nav-tab-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-rose-100/85 hover:bg-white/10 hover:text-white">
           <span>📊</span><span>My Test Record</span>
         </button>
       </div>
@@ -231,7 +251,7 @@
 
     <!-- ==================== TAB 1: HOME — 2-MODE LAUNCHER ==================== -->
     <section id="tab-launcher" class="tab-section space-y-6">
-      <div class="bg-gradient-to-br from-indigo-900 via-slate-900 to-indigo-950 text-white rounded-3xl p-5 sm:p-7 shadow-xl border border-indigo-400/35 space-y-4">
+      <div class="bg-gradient-to-br from-rose-950 via-stone-900 to-[#3b0a18] text-white rounded-3xl p-5 sm:p-7 shadow-xl border border-rose-400/35 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-4">
           <div class="max-w-2xl">
             <div class="flex flex-wrap items-center gap-2 mb-2.5">
@@ -239,27 +259,27 @@
               <span class="inline-block px-3 py-0.5 rounded-full bg-amber-400/20 border border-amber-300/60 text-amber-200 text-xs font-extrabold">🏛️ JAC Inter Arts 2027 • Hindi Medium</span>
             </div>
             <h2 class="font-classic text-lg sm:text-2xl font-black leading-snug text-white">Experience Your Real JAC Class 12 (Arts) Board Exam 2027!</h2>
-            <p class="text-xs sm:text-sm text-indigo-100/90 mt-1.5 leading-relaxed">
+            <p class="text-xs sm:text-sm text-rose-100/90 mt-1.5 leading-relaxed">
               100% Free Online Practice for JAC Class 12 Arts students — exact <strong class="text-amber-200">80-Mark (Geography 70-Mark) Board Exam Pattern</strong>, live timer, instant MCQ score, Self Copy Check, and all 98 chapters of History, Political Science, Geography, Economics, Hindi Elective &amp; English Core.
             </p>
           </div>
           <div class="flex gap-2.5 text-center">
-            <div class="bg-white/10 backdrop-blur-sm px-4 py-2.5 rounded-2xl border border-indigo-300/30 shadow-sm">
+            <div class="bg-white/10 backdrop-blur-sm px-4 py-2.5 rounded-2xl border border-rose-300/30 shadow-sm">
               <div class="font-classic text-xl font-black text-amber-300">98</div>
-              <div class="text-[11px] text-indigo-100 font-semibold">Chapters</div>
+              <div class="text-[11px] text-rose-100 font-semibold">Chapters</div>
             </div>
-            <div class="bg-white/10 backdrop-blur-sm px-4 py-2.5 rounded-2xl border border-indigo-300/30 shadow-sm">
+            <div class="bg-white/10 backdrop-blur-sm px-4 py-2.5 rounded-2xl border border-rose-300/30 shadow-sm">
               <div class="font-classic text-xl font-black text-white">80/70M</div>
-              <div class="text-[11px] text-indigo-100 font-semibold">Board Mock</div>
+              <div class="text-[11px] text-rose-100 font-semibold">Board Mock</div>
             </div>
-            <div class="bg-white/10 backdrop-blur-sm px-4 py-2.5 rounded-2xl border border-indigo-300/30 shadow-sm">
+            <div class="bg-white/10 backdrop-blur-sm px-4 py-2.5 rounded-2xl border border-rose-300/30 shadow-sm">
               <div class="font-classic text-xl font-black text-sky-300">44M</div>
-              <div class="text-[11px] text-indigo-100 font-semibold">Chapter Test</div>
+              <div class="text-[11px] text-rose-100 font-semibold">Chapter Test</div>
             </div>
           </div>
         </div>
         <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-white/15">
-          <div class="flex flex-wrap gap-2 text-[11px] sm:text-xs font-bold text-indigo-100">
+          <div class="flex flex-wrap gap-2 text-[11px] sm:text-xs font-bold text-rose-100">
             <span class="px-2.5 py-1 rounded-lg bg-white/10 border border-white/15">✅ 100% Free Online Practice</span>
             <span class="px-2.5 py-1 rounded-lg bg-white/10 border border-white/15">🎯 Real JAC Board Exam Pattern</span>
             <span class="px-2.5 py-1 rounded-lg bg-white/10 border border-white/15">⏱️ Live Timer &amp; Instant Score</span>
@@ -281,20 +301,20 @@
       <!-- Clean 2-Column Launcher -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <!-- Mode A: Chapter-Wise Practice Test (44 Marks) -->
-        <div class="bg-white rounded-2xl shadow-md border border-indigo-200/80 overflow-hidden flex flex-col">
-          <div class="px-5 py-4 bg-gradient-to-r from-indigo-700 via-blue-700 to-indigo-800 text-white border-b border-indigo-600 flex items-center justify-between gap-2">
+        <div class="bg-white rounded-2xl shadow-md border border-rose-200/80 overflow-hidden flex flex-col">
+          <div class="px-5 py-4 bg-gradient-to-r from-rose-800 via-rose-900 to-amber-900 text-white border-b border-rose-600 flex items-center justify-between gap-2">
             <div>
               <h3 class="font-classic text-base font-extrabold text-white">📘 Mode A: Chapter-Wise Practice Test</h3>
-              <p class="text-xs text-indigo-100/90 mt-0.5">Practise any single chapter and test your preparation free</p>
+              <p class="text-xs text-rose-100/90 mt-0.5">Practise any single chapter and test your preparation free</p>
             </div>
             <span class="px-3 py-1 rounded-full bg-white/20 border border-white/30 text-white text-xs font-extrabold shrink-0">44 Marks • 60 Mins</span>
           </div>
           <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
             <div class="space-y-4">
-              <div class="bg-indigo-50/70 border border-dashed border-indigo-300 rounded-xl p-3.5 text-xs text-slate-700 space-y-1">
-                <div class="font-extrabold text-indigo-950">Test Pattern (Total 25 Questions = 44 Marks):</div>
+              <div class="bg-rose-50/70 border border-dashed border-rose-300 rounded-xl p-3.5 text-xs text-slate-700 space-y-1">
+                <div class="font-extrabold text-rose-950">Test Pattern (Total 25 Questions = 44 Marks):</div>
                 <div class="flex flex-wrap gap-1.5 pt-1">
-                  <span class="px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-900 font-bold">Sec A: 15 MCQ (15M)</span>
+                  <span class="px-2 py-0.5 rounded-md bg-rose-100 text-rose-900 font-bold">Sec A: 15 MCQ (15M)</span>
                   <span class="px-2 py-0.5 rounded-md bg-amber-100 text-amber-900 font-bold">Sec B: 4×2M (8M)</span>
                   <span class="px-2 py-0.5 rounded-md bg-sky-100 text-sky-900 font-bold">Sec C: 3×3M (9M)</span>
                   <span class="px-2 py-0.5 rounded-md bg-purple-100 text-purple-900 font-bold">Sec D: 3×4M (12M)</span>
@@ -303,16 +323,16 @@
 
               <div>
                 <label for="cw-subject" class="block text-xs font-extrabold text-slate-700 mb-1.5">1. Select Subject</label>
-                <select id="cw-subject" onchange="populateChapterDropdown()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-900 focus:border-indigo-600 focus:outline-none"></select>
+                <select id="cw-subject" onchange="populateChapterDropdown()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-900 focus:border-rose-700 focus:outline-none"></select>
               </div>
 
               <div>
                 <label for="cw-chapter" class="block text-xs font-extrabold text-slate-700 mb-1.5">2. Select Chapter (98 Chapters Available)</label>
-                <select id="cw-chapter" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-900 focus:border-indigo-600 focus:outline-none"></select>
+                <select id="cw-chapter" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-900 focus:border-rose-700 focus:outline-none"></select>
               </div>
             </div>
 
-            <button type="button" onclick="launchChapterMiniMock()" class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-indigo-600 to-blue-700 hover:from-indigo-700 hover:to-blue-800 text-white font-extrabold text-sm shadow-lg shadow-indigo-600/25 transition active:scale-[0.99]">
+            <button type="button" onclick="launchChapterMiniMock()" class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-rose-700 to-rose-900 hover:from-rose-800 hover:to-rose-950 text-white font-extrabold text-sm shadow-lg shadow-rose-800/25 transition active:scale-[0.99]">
               🚀 Start Chapter Test (44 Marks)
             </button>
           </div>
@@ -320,10 +340,10 @@
 
         <!-- Mode B: Full Subject JAC Board Mock (80M / Geo 70M) -->
         <div class="bg-white rounded-2xl shadow-md border border-amber-300/80 overflow-hidden flex flex-col">
-          <div class="px-5 py-4 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border-b-2 border-amber-400/70 flex items-center justify-between gap-2">
+          <div class="px-5 py-4 bg-gradient-to-r from-stone-950 via-rose-950 to-stone-950 text-white border-b-2 border-amber-400/70 flex items-center justify-between gap-2">
             <div>
               <h3 class="font-classic text-base font-extrabold text-amber-300">🏛️ Mode B: Full Board Mock Test</h3>
-              <p class="text-xs text-indigo-100/85 mt-0.5">Real JAC 2027 Inter Final Exam experience (3 Hours)</p>
+              <p class="text-xs text-rose-100/85 mt-0.5">Real JAC 2027 Inter Final Exam experience (3 Hours)</p>
             </div>
             <span id="mock-marks-badge" class="px-3 py-1 rounded-full bg-amber-400 text-slate-950 text-xs font-extrabold shrink-0">80 Marks • 180 Mins</span>
           </div>
@@ -346,7 +366,7 @@
               </div>
             </div>
 
-            <button type="button" onclick="launchFullSubjectMock()" class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 hover:from-black hover:via-indigo-900 hover:to-black text-amber-300 border border-amber-400/60 font-extrabold text-sm shadow-lg shadow-slate-900/25 transition active:scale-[0.99]">
+            <button type="button" onclick="launchFullSubjectMock()" class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-stone-950 via-rose-950 to-stone-950 hover:from-black hover:via-rose-900 hover:to-black text-amber-300 border border-amber-400/60 font-extrabold text-sm shadow-lg shadow-slate-900/25 transition active:scale-[0.99]">
               🏛️ Start Full Board Mock Test
             </button>
           </div>
@@ -357,26 +377,26 @@
     <!-- ==================== TAB 2: 98 CHAPTERS CHECKLIST ==================== -->
     <section id="tab-syllabus" class="tab-section hidden space-y-4">
       <div class="flex items-center justify-between gap-2">
-        <button type="button" onclick="goBackHome()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-indigo-950 text-amber-300 text-xs font-extrabold shadow-sm transition">⬅ Back to Home</button>
-        <span class="text-xs font-bold text-indigo-800">📚 98 Chapters Checklist</span>
+        <button type="button" onclick="goBackHome()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-rose-950 text-amber-300 text-xs font-extrabold shadow-sm transition">⬅ Back to Home</button>
+        <span class="text-xs font-bold text-rose-800">📚 98 Chapters Checklist</span>
       </div>
-      <div class="bg-white rounded-2xl shadow-md border border-indigo-200/80 p-5">
+      <div class="bg-white rounded-2xl shadow-md border border-rose-200/80 p-5">
         <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
           <div>
             <h2 class="font-classic text-lg font-extrabold text-slate-900">📚 JAC Board Class 12 Arts (2026–27) — 98 Chapters Checklist</h2>
             <p class="text-xs text-slate-500 mt-0.5">Tick completed chapters, read quick revision notes, or start a 44-Mark Chapter Test directly.</p>
           </div>
           <div class="text-right">
-            <span id="syl-overall-text" class="text-sm font-extrabold text-indigo-700">0 / 98 Completed (0%)</span>
+            <span id="syl-overall-text" class="text-sm font-extrabold text-rose-700">0 / 98 Completed (0%)</span>
           </div>
         </div>
-        <div class="w-full h-3 bg-indigo-100 rounded-full overflow-hidden mb-4">
-          <div id="syl-overall-bar" class="h-full bg-gradient-to-r from-indigo-600 via-blue-600 to-amber-500 transition-all duration-300" style="width:0%"></div>
+        <div class="w-full h-3 bg-rose-100 rounded-full overflow-hidden mb-4">
+          <div id="syl-overall-bar" class="h-full bg-gradient-to-r from-rose-700 via-amber-600 to-amber-400 transition-all duration-300" style="width:0%"></div>
         </div>
 
         <!-- Quick Chapter Search -->
         <div class="mb-4">
-          <input id="syl-search-input" type="text" oninput="setSylSearch(this.value)" placeholder="🔍 Search any chapter (e.g., हड़प्पा, UNO, झरिया, कुटज, Indigo, गांधी)..." class="w-full px-3.5 py-2.5 rounded-xl border border-indigo-200 bg-indigo-50/35 text-sm font-semibold text-slate-900 focus:border-indigo-600 focus:bg-white focus:outline-none">
+          <input id="syl-search-input" type="text" oninput="setSylSearch(this.value)" placeholder="🔍 Search any chapter (e.g., हड़प्पा, UNO, झरिया, कुटज, Indigo, गांधी)..." class="w-full px-3.5 py-2.5 rounded-xl border border-rose-200 bg-rose-50/35 text-sm font-semibold text-slate-900 focus:border-rose-700 focus:bg-white focus:outline-none">
         </div>
 
         <!-- Subject Filter Pills -->
@@ -401,18 +421,18 @@
     <!-- ==================== TAB 3: PERMANENT TEST RECORD ==================== -->
     <section id="tab-history" class="tab-section hidden space-y-4">
       <div class="flex items-center justify-between gap-2">
-        <button type="button" onclick="goBackHome()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-indigo-950 text-amber-300 text-xs font-extrabold shadow-sm transition">⬅ Back to Home</button>
-        <span class="text-xs font-bold text-indigo-800">📊 My Test Record</span>
+        <button type="button" onclick="goBackHome()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-rose-950 text-amber-300 text-xs font-extrabold shadow-sm transition">⬅ Back to Home</button>
+        <span class="text-xs font-bold text-rose-800">📊 My Test Record</span>
       </div>
       <!-- Stats Cards -->
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <div class="bg-white rounded-2xl p-4 shadow-sm border border-indigo-100">
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-rose-100">
           <p class="text-xs font-bold text-slate-500">Total Tests Given</p>
           <p id="stat-total-tests" class="font-classic text-2xl font-black text-slate-900 mt-1">0</p>
         </div>
-        <div class="bg-white rounded-2xl p-4 shadow-sm border border-indigo-100">
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-rose-100">
           <p class="text-xs font-bold text-slate-500">Average Score (%)</p>
-          <p id="stat-avg-pct" class="font-classic text-2xl font-black text-indigo-700 mt-1">0%</p>
+          <p id="stat-avg-pct" class="font-classic text-2xl font-black text-rose-700 mt-1">0%</p>
         </div>
         <div class="bg-white rounded-2xl p-4 shadow-sm border border-amber-200/80">
           <p class="text-xs font-bold text-slate-500">Best Score</p>
@@ -425,10 +445,10 @@
       </div>
 
       <!-- History List -->
-      <div class="bg-white rounded-2xl shadow-md border border-indigo-100 overflow-hidden">
-        <div class="px-5 py-4 bg-indigo-50/50 border-b border-indigo-100 flex items-center justify-between">
+      <div class="bg-white rounded-2xl shadow-md border border-rose-100 overflow-hidden">
+        <div class="px-5 py-4 bg-rose-50/50 border-b border-rose-100 flex items-center justify-between">
           <h3 class="text-sm font-extrabold text-slate-900">🗂️ Saved Test History (Permanent Record)</h3>
-          <span class="px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 text-xs font-bold">🔒 Auto-Saved Permanently</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800 text-xs font-bold">🔒 Auto-Saved Permanently</span>
         </div>
         <div id="history-list" class="divide-y divide-slate-200"></div>
       </div>
@@ -436,14 +456,14 @@
   </main>
 
   <!-- Floating Creator Pill -->
-  <a href="#creator-tribute" onclick="scrollToCreator(event)" class="no-print fixed bottom-4 right-4 z-40 inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-gradient-to-r from-slate-900 to-indigo-950 text-amber-300 border-2 border-amber-400 text-xs font-extrabold shadow-xl hover:scale-105 transition">
+  <a href="#creator-tribute" onclick="scrollToCreator(event)" class="no-print fixed bottom-4 right-4 z-40 inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-gradient-to-r from-slate-900 to-rose-950 text-amber-300 border-2 border-amber-400 text-xs font-extrabold shadow-xl hover:scale-105 transition">
     ✨ Created by Prem Kumar
   </a>
 
   <!-- ==================== PREM KUMAR CREATOR & TRIBUTE SECTION ==================== -->
   <footer id="creator-tribute" class="max-w-7xl w-full mx-auto px-4 pb-16 pt-4">
-    <div class="rounded-3xl overflow-hidden bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-950 text-white border-2 border-amber-400/40 shadow-2xl">
-      <div class="h-1.5 bg-gradient-to-r from-amber-400 via-indigo-400 to-amber-500"></div>
+    <div class="rounded-3xl overflow-hidden bg-gradient-to-br from-stone-950 via-[#3b0a18] to-stone-950 text-white border-2 border-amber-400/40 shadow-2xl">
+      <div class="h-1.5 bg-gradient-to-r from-amber-400 via-rose-400 to-amber-500"></div>
       <div class="p-6 sm:p-8 space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5">
           <div class="flex items-center gap-4">
@@ -451,7 +471,7 @@
             <div>
               <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-300/50 text-amber-200 text-xs font-extrabold mb-1">⭐ Official Creator &amp; Visionary</span>
               <h2 class="font-classic text-xl sm:text-2xl font-black text-white">Prem Kumar <span class="text-amber-300">(प्रेम कुमार)</span></h2>
-              <p class="text-xs sm:text-sm text-indigo-200/85">Founder, Mastermind &amp; Chief Guide — JAC Board Class 12 Arts 2027 Online Practice Portal</p>
+              <p class="text-xs sm:text-sm text-rose-100/85">Founder, Mastermind &amp; Chief Guide — JAC Board Class 12 Arts 2027 Online Practice Portal</p>
             </div>
           </div>
           <span class="px-3 py-1.5 rounded-full bg-amber-400/15 border border-amber-300/40 text-amber-200 text-xs font-extrabold">🌐 100% Free Online Practice</span>
@@ -459,7 +479,7 @@
 
         <div class="bg-white/5 border border-white/10 rounded-2xl p-4 sm:p-5">
           <h3 class="text-sm font-extrabold text-amber-300 mb-1.5">🏆 About the Creator</h3>
-          <p class="text-xs sm:text-sm text-indigo-100/90 leading-relaxed">
+          <p class="text-xs sm:text-sm text-rose-100/90 leading-relaxed">
             This complete <strong>JAC Board Class 12 Arts (2026–27) Free Online Practice Portal</strong> is built for Jharkhand Board students to experience <strong>how their real Inter Arts Board Exam will feel</strong> before exam day.
             Crafted with dedication by <strong class="text-amber-300">Prem Kumar</strong>, this 100% free online portal brings together all 98 latest chapters across 6 subjects, authentic 80-Mark (Geography 70-Mark) Full Board Mock Tests, 44-Mark Chapter Practice Tests, Smart Self Copy Check, and Printable JAC Marksheets in one classic interface.
           </p>
@@ -476,7 +496,7 @@
               <div>
                 <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-amber-300">YouTube Channel</span>
                 <h3 class="font-classic text-lg sm:text-xl font-black text-white leading-tight">Prem GenZ</h3>
-                <p class="text-xs sm:text-sm text-indigo-100/85 mt-0.5">Subscribe on YouTube and join the Prem GenZ family.</p>
+                <p class="text-xs sm:text-sm text-rose-100/85 mt-0.5">Subscribe on YouTube and join the Prem GenZ family.</p>
               </div>
             </div>
             <div class="flex flex-wrap items-center gap-2">
@@ -492,7 +512,7 @@
           </div>
 
           <!-- WhatsApp Channel -->
-          <div class="rounded-2xl bg-gradient-to-r from-indigo-950/90 via-slate-900 to-slate-900 border border-amber-400/45 p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4">
+          <div class="rounded-2xl bg-gradient-to-r from-rose-950/90 via-slate-900 to-slate-900 border border-amber-400/45 p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4">
             <div class="flex items-center gap-3.5">
               <div class="w-12 h-12 rounded-2xl bg-slate-800 border border-amber-400/45 flex items-center justify-center shadow-lg shrink-0">
                 <svg class="w-6 h-6 fill-[#25D366] shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2C6.494 2 2 6.494 2 12.031c0 1.766.462 3.49 1.339 5.01L2 22l5.106-1.338a9.986 9.986 0 0 0 4.925 1.298h.004c5.536 0 10.03-4.494 10.03-10.031C22.065 6.494 17.567 2 12.031 2zm5.847 14.17c-.246.693-1.44 1.326-1.995 1.409-.513.077-1.16.109-1.872-.118-.434-.139-.99-.322-1.703-.63-2.997-1.294-4.953-4.316-5.103-4.516-.15-.2-1.22-1.622-1.22-3.095 0-1.473.77-2.196 1.044-2.495.274-.299.598-.374.797-.374.199 0 .398.002.573.01.184.009.43-.07.673.514.249.6.847 2.071.922 2.221.075.15.125.324.025.524-.1.2-.15.324-.299.499-.15.174-.315.39-.449.524-.149.149-.304.312-.131.611.174.299.774 1.277 1.662 2.069 1.142 1.018 2.104 1.334 2.403 1.483.299.15.473.125.648-.075.174-.2.747-.873.947-1.172.199-.299.399-.249.673-.15.274.1 1.744.823 2.043.972.299.15.498.225.573.349.075.125.075.723-.172 1.416z"/></svg>
@@ -500,7 +520,7 @@
               <div>
                 <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-amber-300">WhatsApp Channel</span>
                 <h3 class="font-classic text-lg sm:text-xl font-black text-white leading-tight">GenZ Family</h3>
-                <p class="text-xs sm:text-sm text-indigo-100/85 mt-0.5">Join GenZ Family.</p>
+                <p class="text-xs sm:text-sm text-rose-100/85 mt-0.5">Join GenZ Family.</p>
               </div>
             </div>
             <div class="flex flex-wrap items-center gap-2">
@@ -520,27 +540,27 @@
           <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
             <p class="text-[11px] font-extrabold uppercase tracking-wider text-amber-300">Created By</p>
             <p class="text-base font-extrabold mt-1">Prem Kumar</p>
-            <p class="text-xs text-indigo-200/75">Founder &amp; Portal Developer</p>
+            <p class="text-xs text-rose-100/75">Founder &amp; Portal Developer</p>
           </div>
           <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
-            <p class="text-[11px] font-extrabold uppercase tracking-wider text-indigo-300">Master By</p>
+            <p class="text-[11px] font-extrabold uppercase tracking-wider text-rose-200">Master By</p>
             <p class="text-base font-extrabold mt-1">Prem Kumar</p>
-            <p class="text-xs text-indigo-200/75">Syllabus &amp; Exam Architect</p>
+            <p class="text-xs text-rose-100/75">Syllabus &amp; Exam Architect</p>
           </div>
           <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
             <p class="text-[11px] font-extrabold uppercase tracking-wider text-sky-300">Guided By</p>
             <p class="text-base font-extrabold mt-1">Prem Kumar</p>
-            <p class="text-xs text-indigo-200/75">Chief Academic Mentor</p>
+            <p class="text-xs text-rose-100/75">Chief Academic Mentor</p>
           </div>
           <div class="bg-white/5 border border-amber-400/40 rounded-2xl p-4">
             <p class="text-[11px] font-extrabold uppercase tracking-wider text-amber-300">Official Contact</p>
             <p class="text-base font-extrabold mt-1">Prem Kumar</p>
             <a id="prem-email-display" href="mailto:prem108official@gmail.com" class="block text-xs text-amber-300 break-all my-1.5 hover:underline">prem108official@gmail.com</a>
-            <p class="text-[11px] text-indigo-200/75">🔒 Verified Official Contact</p>
+            <p class="text-[11px] text-rose-100/75">🔒 Verified Official Contact</p>
           </div>
         </div>
 
-        <div class="pt-4 border-t border-white/10 flex flex-wrap justify-between gap-2 text-xs text-indigo-200/70">
+        <div class="pt-4 border-t border-white/10 flex flex-wrap justify-between gap-2 text-xs text-rose-100/70">
           <span>© 2026–27 <strong class="text-amber-300">Prem Kumar</strong> • JAC Board Class 12 Arts Online Practice Portal.</span>
           <span>Created by Prem Kumar | Master by Prem Kumar | Guided by Prem Kumar</span>
         </div>
@@ -552,7 +572,7 @@
 <!-- ==================== EXAM HALL VIEW ==================== -->
 <div id="exam-hall-view" class="hidden min-h-screen flex flex-col bg-[#f4f6fb]">
   <!-- Sticky Exam Topbar (Royal Navy & Gold Depth) -->
-  <header class="sticky top-0 z-50 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border-b-4 border-amber-400 shadow-lg px-4 py-3">
+  <header class="sticky top-0 z-50 bg-gradient-to-r from-stone-950 via-rose-950 to-stone-950 text-white border-b-4 border-amber-400 shadow-lg px-4 py-3">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-2.5">
         <button type="button" onclick="openExitExamModal()" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white text-xs sm:text-sm font-extrabold transition shrink-0">⬅ Exit</button>
@@ -561,7 +581,7 @@
             <h2 id="exam-title" class="font-classic text-sm sm:text-base font-extrabold text-white">JAC Board Exam</h2>
             <span id="exam-badge" class="px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-300 text-amber-200 text-xs font-extrabold">80 Marks</span>
           </div>
-          <p class="text-xs text-indigo-200/90 mt-0.5">Student: <strong id="exam-student-name" class="text-white">Student</strong> • JAC Board Class 12 Arts (2027) • Created by Prem Kumar</p>
+          <p class="text-xs text-rose-100/90 mt-0.5">Student: <strong id="exam-student-name" class="text-white">Student</strong> • JAC Board Class 12 Arts (2027) • Created by Prem Kumar</p>
         </div>
       </div>
       <div class="flex items-center gap-2.5 flex-wrap">
@@ -588,8 +608,8 @@
       <div>
         <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-slate-200">
           <div class="flex flex-wrap items-center gap-2">
-            <span id="q-num-badge" class="px-3 py-1 rounded-lg bg-indigo-700 text-white text-xs font-extrabold">Question 1 / 25</span>
-            <span id="q-marks-badge" class="px-2.5 py-1 rounded-lg bg-indigo-50 border border-indigo-200 text-indigo-800 text-xs font-extrabold">1 Mark</span>
+            <span id="q-num-badge" class="px-3 py-1 rounded-lg bg-rose-800 text-white text-xs font-extrabold">Question 1 / 25</span>
+            <span id="q-marks-badge" class="px-2.5 py-1 rounded-lg bg-rose-50 border border-rose-200 text-rose-800 text-xs font-extrabold">1 Mark</span>
             <span id="q-sec-badge" class="px-2.5 py-1 rounded-lg bg-amber-50 border border-amber-200 text-amber-900 text-xs font-extrabold">Section A</span>
           </div>
           <span id="q-topic-text" class="text-xs font-bold text-slate-500"></span>
@@ -606,7 +626,7 @@
             <span>✍️ Answer Sheet (Write clearly in points):</span>
             <span id="subj-word-info" class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700">Words: 0 | Target: 30-40 words</span>
           </div>
-          <textarea id="subj-textarea" oninput="handleSubjInput()" placeholder="Write your answer here (Hindi / English)..." class="ruled-notebook w-full min-h-[240px] p-4 rounded-xl border-2 border-slate-300 focus:border-indigo-600 focus:outline-none text-sm sm:text-base text-slate-900 resize-y"></textarea>
+          <textarea id="subj-textarea" oninput="handleSubjInput()" placeholder="Write your answer here (Hindi / English)..." class="ruled-notebook w-full min-h-[240px] p-4 rounded-xl border-2 border-slate-300 focus:border-rose-700 focus:outline-none text-sm sm:text-base text-slate-900 resize-y"></textarea>
         </div>
       </div>
 
@@ -617,7 +637,7 @@
           <button type="button" onclick="toggleMarkForReview()" class="px-3.5 py-2 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-xs sm:text-sm font-bold">📌 Mark Review</button>
           <button type="button" onclick="clearCurrentAnswer()" class="px-3.5 py-2 rounded-xl border border-slate-300 text-slate-700 text-xs sm:text-sm font-bold hover:bg-slate-50">🧹 Clear</button>
         </div>
-        <button type="button" onclick="saveAndNextQuestion()" class="px-5 py-2.5 rounded-xl bg-indigo-700 hover:bg-indigo-800 text-white text-xs sm:text-sm font-extrabold shadow-md">Save &amp; Next ➡</button>
+        <button type="button" onclick="saveAndNextQuestion()" class="px-5 py-2.5 rounded-xl bg-rose-800 hover:bg-rose-900 text-white text-xs sm:text-sm font-extrabold shadow-md">Save &amp; Next ➡</button>
       </div>
     </div>
 
@@ -625,11 +645,11 @@
     <aside class="lg:col-span-4 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 h-fit lg:sticky lg:top-24">
       <div class="flex items-center justify-between mb-3">
         <h4 class="text-sm font-extrabold text-slate-900">Question Palette</h4>
-        <span id="pal-done-badge" class="px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 text-xs font-extrabold">0 Attempted</span>
+        <span id="pal-done-badge" class="px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800 text-xs font-extrabold">0 Attempted</span>
       </div>
       <div id="palette-grid" class="grid grid-cols-5 sm:grid-cols-6 lg:grid-cols-5 gap-2 max-h-[340px] overflow-y-auto p-1"></div>
       <div class="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-slate-200 text-xs font-semibold text-slate-600">
-        <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-indigo-600 inline-block"></span> Answered (<span id="cnt-ans">0</span>)</div>
+        <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-rose-600 inline-block"></span> Answered (<span id="cnt-ans">0</span>)</div>
         <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-purple-600 inline-block"></span> Marked (<span id="cnt-mark">0</span>)</div>
         <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-slate-200 border border-slate-300 inline-block"></span> Unanswered (<span id="cnt-unans">0</span>)</div>
         <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded border-2 border-amber-500 inline-block"></span> Current</div>
@@ -640,17 +660,17 @@
 
 <!-- ==================== RESULT & SELF COPY EVALUATION VIEW ==================== -->
 <div id="result-view" class="hidden min-h-screen flex flex-col bg-[#f4f6fb]">
-  <header class="sticky top-0 z-50 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border-b-4 border-amber-400 shadow-lg px-4 py-3">
+  <header class="sticky top-0 z-50 bg-gradient-to-r from-stone-950 via-rose-950 to-stone-950 text-white border-b-4 border-amber-400 shadow-lg px-4 py-3">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-2.5">
         <button type="button" onclick="goBackFromResult()" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white text-xs sm:text-sm font-extrabold transition shrink-0">⬅ Back</button>
         <div>
           <h1 class="font-classic text-base sm:text-lg font-extrabold text-white">📋 Result &amp; Self Copy Check</h1>
-          <p class="text-xs text-indigo-200/90">JAC Board Class 12 Arts 2027 • Created by Prem Kumar</p>
+          <p class="text-xs text-rose-100/90">JAC Board Class 12 Arts 2027 • Created by Prem Kumar</p>
         </div>
       </div>
       <div class="flex flex-wrap gap-2">
-        <button type="button" onclick="printMarksheet()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow-sm">🖨️ Print / PDF Marksheet</button>
+        <button type="button" onclick="printMarksheet()" class="px-3.5 py-2 rounded-xl bg-rose-700 hover:bg-rose-800 text-white text-xs font-extrabold shadow-sm">🖨️ Print / PDF Marksheet</button>
         <button type="button" onclick="exitResultToTab('history')" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-950 text-xs font-extrabold">📊 Test Record</button>
         <button type="button" onclick="exitResultToTab('launcher')" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-extrabold">🏠 Home</button>
       </div>
@@ -659,36 +679,36 @@
 
   <main class="max-w-7xl w-full mx-auto px-4 py-6 space-y-5 flex-1">
     <!-- Top Summary Banner -->
-    <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white rounded-2xl p-5 sm:p-6 shadow-xl border border-amber-400/40 flex flex-wrap items-center justify-between gap-5">
+    <div class="bg-gradient-to-r from-stone-950 via-rose-950 to-stone-950 text-white rounded-2xl p-5 sm:p-6 shadow-xl border border-amber-400/40 flex flex-wrap items-center justify-between gap-5">
       <div class="space-y-1">
         <span id="res-mode-badge" class="inline-block px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-300 text-amber-200 text-xs font-extrabold"></span>
         <h2 id="res-title" class="font-classic text-lg sm:text-xl font-black text-white"></h2>
-        <p id="res-meta" class="text-xs text-indigo-200/90"></p>
+        <p id="res-meta" class="text-xs text-rose-100/90"></p>
         <p id="res-breakdown" class="text-xs sm:text-sm text-amber-200 font-bold pt-1"></p>
       </div>
       <div class="flex flex-wrap items-center gap-4 sm:gap-6">
-        <div class="text-center bg-white/10 px-4 py-2.5 rounded-2xl border border-indigo-300/30">
-          <div class="text-[11px] text-indigo-200 font-semibold">Total Marks</div>
+        <div class="text-center bg-white/10 px-4 py-2.5 rounded-2xl border border-rose-300/30">
+          <div class="text-[11px] text-rose-200 font-semibold">Total Marks</div>
           <div id="res-total-score" class="font-classic text-2xl sm:text-3xl font-black text-amber-300">0 / 80</div>
         </div>
-        <div class="text-center bg-white/10 px-4 py-2.5 rounded-2xl border border-indigo-300/30">
-          <div class="text-[11px] text-indigo-200 font-semibold">Percentage</div>
+        <div class="text-center bg-white/10 px-4 py-2.5 rounded-2xl border border-rose-300/30">
+          <div class="text-[11px] text-rose-200 font-semibold">Percentage</div>
           <div id="res-pct" class="font-classic text-2xl sm:text-3xl font-black text-sky-300">0%</div>
         </div>
         <div class="text-center">
-          <div class="text-[11px] text-indigo-200 font-semibold">JAC Division</div>
+          <div class="text-[11px] text-rose-200 font-semibold">JAC Division</div>
           <div id="res-division" class="mt-1 px-3 py-1.5 rounded-xl bg-amber-400/20 border border-amber-300/50 text-sm font-black text-amber-200">1st Div</div>
         </div>
       </div>
     </div>
 
     <!-- Result Sub-Tabs -->
-    <div class="flex flex-wrap items-center justify-between gap-3 bg-white p-2.5 rounded-2xl shadow-sm border border-indigo-100">
+    <div class="flex flex-wrap items-center justify-between gap-3 bg-white p-2.5 rounded-2xl shadow-sm border border-rose-100">
       <div class="flex flex-wrap gap-2">
-        <button type="button" id="res-tab-subj-btn" onclick="switchResultTab('subj')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-indigo-700 text-white shadow-sm">✍️ Self Copy Check (Subjective)</button>
+        <button type="button" id="res-tab-subj-btn" onclick="switchResultTab('subj')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-rose-800 text-white shadow-sm">✍️ Self Copy Check (Subjective)</button>
         <button type="button" id="res-tab-mcq-btn" onclick="switchResultTab('mcq')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold text-slate-600 hover:bg-slate-100">✅ MCQ Answer Key</button>
       </div>
-      <button type="button" id="save-eval-btn" onclick="saveFinalEvaluation()" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-indigo-950 text-amber-300 text-xs sm:text-sm font-extrabold shadow-sm">💾 Save Final Marks</button>
+      <button type="button" id="save-eval-btn" onclick="saveFinalEvaluation()" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-rose-950 text-amber-300 text-xs sm:text-sm font-extrabold shadow-sm">💾 Save Final Marks</button>
     </div>
 
     <!-- Tab 1: Self Copy Evaluation -->
@@ -1247,6 +1267,12 @@ function saveSyllabus() {
   updateNavbarChapCount();
 }
 
+function trackGA(eventName, params) {
+  try {
+    if (typeof gtag === "function") gtag("event", eventName, params || {});
+  } catch {}
+}
+
 function showToast(msg) {
   const box = document.getElementById("toast-box");
   box.textContent = msg;
@@ -1396,7 +1422,7 @@ function switchTab(tab, fromPopState = false) {
     const active = btn.dataset.tab === tab;
     btn.className = active
       ? "nav-tab-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 shadow-md"
-      : "nav-tab-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-indigo-100/85 hover:bg-white/10 hover:text-white";
+      : "nav-tab-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-rose-100/85 hover:bg-white/10 hover:text-white";
   });
   if (!fromPopState && changed) {
     safePushState({ portalView: "home", tab });
@@ -1671,6 +1697,7 @@ function startExam(config) {
   renderExamQuestion();
   renderPalette();
   startTimer();
+  trackGA("test_started", { subject: activeExam.subject, mode: activeExam.modeLabel });
   scrollTopInstant();
 }
 
@@ -1725,7 +1752,7 @@ function renderSectionTabs() {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = sec === curSec
-      ? "px-3.5 py-1.5 rounded-lg bg-indigo-700 text-white text-xs font-extrabold shadow-sm"
+      ? "px-3.5 py-1.5 rounded-lg bg-rose-800 text-white text-xs font-extrabold shadow-sm"
       : "px-3.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 text-xs font-bold";
     btn.textContent = `${rule.name} (${done}/${rule.req})`;
     btn.onclick = () => {
@@ -1771,9 +1798,9 @@ function renderExamQuestion() {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = selected
-        ? "w-full text-left p-3.5 rounded-xl border-2 border-indigo-600 bg-indigo-50 text-indigo-950 font-bold text-sm flex items-center gap-3 transition shadow-sm"
-        : "w-full text-left p-3.5 rounded-xl border-2 border-slate-200 hover:border-indigo-300 hover:bg-slate-50 text-slate-800 font-semibold text-sm flex items-center gap-3 transition";
-      btn.innerHTML = `<span class="w-7 h-7 rounded-full flex items-center justify-center text-xs font-extrabold shrink-0 ${selected ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600 border border-slate-300'}">${letters[oIdx]}</span><span>${escapeHtml(opt)}</span>`;
+        ? "w-full text-left p-3.5 rounded-xl border-2 border-rose-600 bg-rose-50 text-rose-950 font-bold text-sm flex items-center gap-3 transition shadow-sm"
+        : "w-full text-left p-3.5 rounded-xl border-2 border-slate-200 hover:border-rose-300 hover:bg-slate-50 text-slate-800 font-semibold text-sm flex items-center gap-3 transition";
+      btn.innerHTML = `<span class="w-7 h-7 rounded-full flex items-center justify-center text-xs font-extrabold shrink-0 ${selected ? 'bg-rose-700 text-white' : 'bg-slate-100 text-slate-600 border border-slate-300'}">${letters[oIdx]}</span><span>${escapeHtml(opt)}</span>`;
       btn.onclick = () => {
         activeExam.answers[idx] = oIdx;
         renderExamQuestion();
@@ -1849,7 +1876,7 @@ function renderPalette() {
 
     let cls = "h-9 rounded-lg text-xs font-extrabold transition ";
     if (isMark) { cls += "bg-purple-600 text-white "; cMark++; }
-    else if (has) { cls += "bg-indigo-600 text-white "; cAns++; }
+    else if (has) { cls += "bg-rose-700 text-white "; cAns++; }
     else { cls += "bg-slate-200 text-slate-700 hover:bg-slate-300 "; cUnans++; }
     if (isCur) cls += "ring-2 ring-amber-500 ring-offset-2";
 
@@ -1985,6 +2012,7 @@ function finalizeExamSubmission() {
   activeExam = null;
   testHistory.unshift(record);
   saveHistory();
+  trackGA("test_completed", { subject: record.subject, mode: record.modeLabel, score_pct: record.pct });
   openResultView(record.id, true);
 }
 
@@ -2035,11 +2063,11 @@ function switchResultTab(tab) {
 
   if (tab === "subj") {
     sPan.classList.remove("hidden"); mPan.classList.add("hidden");
-    sBtn.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-indigo-700 text-white shadow-sm";
+    sBtn.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-rose-800 text-white shadow-sm";
     mBtn.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold text-slate-600 hover:bg-slate-100";
   } else {
     mPan.classList.remove("hidden"); sPan.classList.add("hidden");
-    mBtn.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-indigo-700 text-white shadow-sm";
+    mBtn.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-rose-800 text-white shadow-sm";
     sBtn.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold text-slate-600 hover:bg-slate-100";
   }
 }
@@ -2066,20 +2094,20 @@ function renderResultPanels(rec) {
   rec.items.forEach((it, idx) => {
     if (it.type === "subj") {
       const card = document.createElement("div");
-      card.className = "bg-white rounded-2xl shadow-sm border border-indigo-100 border-l-4 border-l-indigo-600 p-5 space-y-3";
+      card.className = "bg-white rounded-2xl shadow-sm border border-rose-100 border-l-4 border-l-rose-700 p-5 space-y-3";
 
       let pills = "";
       for (let m = 0; m <= it.marks; m += 0.5) {
         const active = Number(it.awardedMarks) === m;
-        pills += `<button type="button" onclick="awardSelfMarks('${rec.id}', ${idx}, ${m})" class="px-2.5 py-1 rounded-lg text-xs font-extrabold border transition ${active ? 'bg-indigo-700 text-white border-indigo-700 shadow' : 'bg-white text-slate-700 border-slate-300 hover:bg-indigo-50'}">${m}</button>`;
+        pills += `<button type="button" onclick="awardSelfMarks('${rec.id}', ${idx}, ${m})" class="px-2.5 py-1 rounded-lg text-xs font-extrabold border transition ${active ? 'bg-rose-800 text-white border-rose-700 shadow' : 'bg-white text-slate-700 border-slate-300 hover:bg-rose-50'}">${m}</button>`;
       }
 
-      const kwTags = (it.keywords || []).map(k => `<span class="px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-800 text-[11px] font-bold"># ${escapeHtml(k)}</span>`).join(" ");
+      const kwTags = (it.keywords || []).map(k => `<span class="px-2 py-0.5 rounded-md bg-rose-100 text-rose-800 text-[11px] font-bold"># ${escapeHtml(k)}</span>`).join(" ");
       const smartHint = getOfflineSmartSuggestion(it.userAns, it.keywords, it.marks);
 
       card.innerHTML = `
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <span class="text-xs font-extrabold text-indigo-900 bg-indigo-50 px-2.5 py-1 rounded-lg">Q${idx + 1} • Section ${escapeHtml(it.section)} (${it.marks} Marks)</span>
+          <span class="text-xs font-extrabold text-rose-900 bg-rose-50 px-2.5 py-1 rounded-lg">Q${idx + 1} • Section ${escapeHtml(it.section)} (${it.marks} Marks)</span>
           <span class="text-xs font-extrabold text-amber-900 bg-amber-100 px-2.5 py-1 rounded-lg">Awarded: ${it.awardedMarks} / ${it.marks}</span>
         </div>
         <h4 class="text-sm sm:text-base font-bold text-slate-900 whitespace-pre-line">${escapeHtml(it.question)}</h4>
@@ -2088,10 +2116,10 @@ function renderResultPanels(rec) {
             <div class="text-xs font-extrabold text-slate-700 mb-1">✍️ Your Written Answer:</div>
             <p class="text-xs sm:text-sm text-slate-700 whitespace-pre-wrap">${escapeHtml(it.userAns || "Not attempted.")}</p>
           </div>
-          <div class="bg-indigo-50/70 border border-indigo-200 rounded-xl p-3.5">
-            <div class="text-xs font-extrabold text-indigo-950 mb-1">📘 Model Answer:</div>
+          <div class="bg-rose-50/70 border border-rose-200 rounded-xl p-3.5">
+            <div class="text-xs font-extrabold text-rose-950 mb-1">📘 Model Answer:</div>
             <p class="text-xs sm:text-sm text-slate-800 whitespace-pre-wrap">${escapeHtml(it.modelAnswer)}</p>
-            ${kwTags ? `<div class="flex flex-wrap gap-1 mt-2 pt-2 border-t border-indigo-200">${kwTags}</div>` : ""}
+            ${kwTags ? `<div class="flex flex-wrap gap-1 mt-2 pt-2 border-t border-rose-200">${kwTags}</div>` : ""}
           </div>
         </div>
         <div class="text-xs font-semibold text-amber-950 bg-amber-50/80 px-3 py-2 rounded-lg border border-amber-200">${escapeHtml(smartHint)}</div>
@@ -2225,8 +2253,8 @@ function renderSyllabus() {
   const allBtn = document.createElement("button");
   allBtn.type = "button";
   allBtn.className = currentSylSubj === "ALL"
-    ? "px-3 py-1.5 rounded-xl bg-indigo-700 text-white text-xs font-extrabold shadow-sm"
-    : "px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-indigo-50 text-xs font-bold";
+    ? "px-3 py-1.5 rounded-xl bg-rose-800 text-white text-xs font-extrabold shadow-sm"
+    : "px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-rose-50 text-xs font-bold";
   allBtn.textContent = `All 6 Subjects (${doneCh}/${totalCh})`;
   allBtn.onclick = () => { currentSylSubj = "ALL"; renderSyllabus(); };
   pillsWrap.appendChild(allBtn);
@@ -2236,8 +2264,8 @@ function renderSyllabus() {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = currentSylSubj === s
-      ? "px-3 py-1.5 rounded-xl bg-indigo-700 text-white text-xs font-extrabold shadow-sm"
-      : "px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-indigo-50 text-xs font-bold";
+      ? "px-3 py-1.5 rounded-xl bg-rose-800 text-white text-xs font-extrabold shadow-sm"
+      : "px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-rose-50 text-xs font-bold";
     btn.textContent = `${SUBJECT_META[s].short} (${sDone}/${SYLLABUS[s].length})`;
     btn.onclick = () => { currentSylSubj = s; renderSyllabus(); };
     pillsWrap.appendChild(btn);
@@ -2261,18 +2289,18 @@ function renderSyllabus() {
       row.innerHTML = `
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div class="flex items-start gap-3 flex-1 min-w-[220px]">
-            <input type="checkbox" ${checked ? "checked" : ""} onchange="toggleChapCheck('${ch.id}', this.checked)" class="mt-1 w-4 h-4 accent-indigo-600 cursor-pointer shrink-0">
+            <input type="checkbox" ${checked ? "checked" : ""} onchange="toggleChapCheck('${ch.id}', this.checked)" class="mt-1 w-4 h-4 accent-rose-700 cursor-pointer shrink-0">
             <div>
               <div class="text-sm font-bold ${checked ? 'line-through text-slate-400' : 'text-slate-900'}">${idx + 1}. ${escapeHtml(ch.n)}</div>
               <div class="flex flex-wrap gap-1.5 mt-1">
-                <span class="px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-800 text-[11px] font-bold">${SUBJECT_META[s].short}</span>
+                <span class="px-2 py-0.5 rounded-md bg-rose-50 text-rose-800 text-[11px] font-bold">${SUBJECT_META[s].short}</span>
                 <span class="px-2 py-0.5 rounded-md ${badgeCls} text-[11px] font-extrabold">${ch.p}</span>
               </div>
             </div>
           </div>
           <div class="flex items-center gap-2 shrink-0">
             <button type="button" onclick="toggleQuickTip('tip_${ch.id}')" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">📖 Key Notes</button>
-            <button type="button" onclick="launchChapterMiniMock('${s}', ${idx})" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow-sm">📝 Start Test (44M)</button>
+            <button type="button" onclick="launchChapterMiniMock('${s}', ${idx})" class="px-3 py-1.5 rounded-lg bg-rose-700 hover:bg-rose-800 text-white text-xs font-extrabold shadow-sm">📝 Start Test (44M)</button>
           </div>
         </div>
         <div id="tip_${ch.id}" class="hidden ml-7 p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-950 leading-relaxed">
@@ -2354,10 +2382,10 @@ function renderHistory() {
     <div class="p-4 flex flex-wrap items-center justify-between gap-3 hover:bg-slate-50">
       <div>
         <div class="text-sm font-extrabold text-slate-900">${escapeHtml(r.title)}</div>
-        <div class="text-xs text-slate-500 mt-0.5">${escapeHtml(r.dateStr)} • ${escapeHtml(SUBJECT_META[r.subject]?.short || r.subject)} • <strong>${r.obtainedMarks}/${r.maxMarks} (${r.pct}%)</strong> • <span class="text-indigo-700 font-bold">${escapeHtml(r.division)}</span></div>
+        <div class="text-xs text-slate-500 mt-0.5">${escapeHtml(r.dateStr)} • ${escapeHtml(SUBJECT_META[r.subject]?.short || r.subject)} • <strong>${r.obtainedMarks}/${r.maxMarks} (${r.pct}%)</strong> • <span class="text-rose-700 font-bold">${escapeHtml(r.division)}</span></div>
       </div>
       <div class="flex items-center gap-2">
-        <button type="button" onclick="openResultView('${r.id}')" class="px-3.5 py-1.5 rounded-lg bg-indigo-700 hover:bg-indigo-800 text-white text-xs font-extrabold shadow-sm">View Result &amp; Check Copy</button>
+        <button type="button" onclick="openResultView('${r.id}')" class="px-3.5 py-1.5 rounded-lg bg-rose-800 hover:bg-rose-900 text-white text-xs font-extrabold shadow-sm">View Result &amp; Check Copy</button>
       </div>
     </div>
   `).join("");
